@@ -182,7 +182,7 @@ const featuredCases = computed(() => (cases.value ?? []).filter(c => c.featured)
           :title="partnersSection.title"
           :lead="partnersSection.lead"
         />
-        <div class="grid grid--4">
+        <div class="grid grid--5">
           <BlocksPartnerCard
             v-for="(partner, i) in partners"
             :key="partner.path"

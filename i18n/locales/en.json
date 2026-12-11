@@ -49,7 +49,8 @@
     "mediaEyebrow": "In action",
     "mediaTitle": "See it in action",
     "ctaTitle": "Bring {name} to your organization",
-    "ctaText": "Spectravia represents {name} across the Middle East and Africa. Talk to us about demos, pilots and deployment."
+    "ctaText": "Spectravia represents {name} across the Middle East and Africa. Talk to us about demos, pilots and deployment.",
+    "mattermind": "MatterMind AI"
   },
   "media": {
     "play": "Play video: {title}",
