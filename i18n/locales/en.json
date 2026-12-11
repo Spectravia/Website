@@ -106,13 +106,14 @@
     "backHome": "Back to home"
   },
   "footer": {
-    "tagline": "Driving technological advancement with cutting-edge innovation — AI, immersive reality and enterprise platforms for the Middle East, Africa and beyond.",
+    "tagline": "Driving technological advancement with cutting-edge innovation — AI, immersive reality and enterprise platforms for global markets.",
     "company": "Company",
     "partners": "Partners",
     "contact": "Contact",
-    "region": "Based in the UAE, serving the Middle East & Africa",
+    "region": "Based in the UAE, serving global markets",
     "copyright": "© {year} {name}. All rights reserved.",
-    "motto": "Elevate performance with immersive intelligence"
+    "motto": "Elevate performance with immersive intelligence",
+    "credentials": "Certified & recognised"
   },
   "caseStudies": {
     "eyebrow": "Case studies",
@@ -167,7 +168,7 @@
   },
   "deck": {
     "title": "AI adoption pitch deck",
-    "description": "Spectravia pitch deck: practical AI training, advisory and enablement for organisations in the Middle East and Africa, with case studies.",
+    "description": "Spectravia pitch deck: practical AI training, advisory and enablement for organisations in global markets, with case studies.",
     "previous": "Previous slide",
     "next": "Next slide",
     "counter": "Slide {current} of {total}",
@@ -178,5 +179,9 @@
     "exitFullscreen": "Exit full screen",
     "download": "Download PDF",
     "hint": "Use the arrow keys or swipe to move between slides"
+  },
+  "credentials": {
+    "claude": "Our team is Claude Certified",
+    "microsoft": "Microsoft Solutions Partner"
   }
 }

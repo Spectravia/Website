@@ -15,6 +15,15 @@ export interface NavItem {
   to: string
 }
 
+export interface Credential {
+  /** Badge image under /public (transparent background) */
+  image: string
+  width: number
+  height: number
+  /** i18n key: short caption shown under the badge and used as alt text */
+  label: string
+}
+
 export interface SocialLink {
   label: string
   /** Any lucide icon name, e.g. `lucide:linkedin` */
@@ -88,6 +97,12 @@ export const siteConfig = {
       { label: 'nav.privacy', to: '/privacy' },
     ] satisfies NavItem[],
   },
+
+  /** Certification / partner-programme badges: home "Certified & recognised" strip and footer */
+  credentials: [
+    { image: '/images/credentials/claude-certified.webp', width: 597, height: 600, label: 'credentials.claude' },
+    { image: '/images/credentials/microsoft-solutions-partner.webp', width: 1206, height: 622, label: 'credentials.microsoft' },
+  ] as Credential[],
 
   social: [
     // { label: 'LinkedIn', icon: 'lucide:linkedin', href: 'https://www.linkedin.com/company/spectravia' },

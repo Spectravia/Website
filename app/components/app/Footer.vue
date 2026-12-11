@@ -20,6 +20,26 @@ const year = new Date().getFullYear()
           <p class="site-footer__tagline">
             {{ t('footer.tagline') }}
           </p>
+          <ul
+            v-if="site.credentials.length"
+            class="site-footer__credentials"
+            role="list"
+            :aria-label="t('footer.credentials')"
+          >
+            <li
+              v-for="credential in site.credentials"
+              :key="credential.image"
+            >
+              <img
+                :src="credential.image"
+                :alt="t(credential.label)"
+                :title="t(credential.label)"
+                :width="credential.width"
+                :height="credential.height"
+                loading="lazy"
+              >
+            </li>
+          </ul>
         </div>
 
         <div

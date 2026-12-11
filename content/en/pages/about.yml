@@ -3,7 +3,7 @@ description: Meet Spectravia's leadership team and discover the mission behind o
 hero:
   eyebrow: About Spectravia
   title: Technologists, strategists and builders
-  lead: A leadership team with decades of experience across XR, software engineering and digital transformation — in the Middle East, Africa and global markets.
+  lead: A leadership team with decades of experience across XR, software engineering and digital transformation — across global markets.
 sections:
   - id: mission
     eyebrow: Our mission
@@ -25,8 +25,8 @@ sections:
       - title: Results-driven
         text: Clear objectives and measurable impact, from the first pilot to full deployment.
         icon: lucide:target
-      - title: Regional depth
-        text: Long-standing relationships and market knowledge across the Middle East and Africa.
+      - title: Global reach
+        text: Based in the UAE, with long-standing relationships and market knowledge serving clients in global markets.
         icon: lucide:globe
   - id: team
     eyebrow: Our leadership team

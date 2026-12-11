@@ -1,10 +1,10 @@
-title: AI, XR & Enterprise Platforms in the Middle East
-description: UAE-based Spectravia helps organizations across the Middle East and Africa adopt AI, train teams with immersive XR and build enterprise platforms that deliver results.
+title: AI, XR & Enterprise Platforms for Global Markets
+description: UAE-based Spectravia helps organizations in global markets adopt AI, train teams with immersive XR and build enterprise platforms that deliver results.
 hero:
   eyebrow: AI strategy · XR · Enterprise platforms
   title: AI, XR and enterprise platforms that
   highlight: train, equip and transform teams
-  lead: From our base in the UAE, we help organizations across the Middle East and Africa build AI capability, train their people with immersive XR and run on platforms we engineer in-house, from the first workshop to full deployment.
+  lead: From our base in the UAE, we help organizations in global markets build AI capability, train their people with immersive XR and run on platforms we engineer in-house, from the first workshop to full deployment.
   primaryCta:
     label: Book a 30-minute call
     to: /contact?topic=call
@@ -49,12 +49,12 @@ sections:
         icon: lucide:trending-up
   - id: industries
     eyebrow: Industries
-    title: Built for the sectors that power the region
+    title: Built for the sectors that power economies
     lead: From oil fields to lecture halls, we tailor proven technologies to the realities of each industry.
   - id: cases
     eyebrow: Case studies
     title: Proven impact, measured results
-    lead: A selection of AI and extended reality projects delivered across the region.
+    lead: A selection of AI and extended reality projects delivered for our clients.
     cta:
       label: View all case studies
       to: /case-studies
@@ -62,11 +62,15 @@ sections:
     eyebrow: Our partners
     title: Built in-house, extended by global specialists
     lead: We design and build AI and platform solutions in-house. For specialist needs, we represent global leaders across the Middle East and Africa — Fifth Ingenium for industrial XR, Blippar for AR, Next World for VR safety training and RPM Training Solutions for performance programmes.
+  - id: credentials
+    eyebrow: Certified & recognised
+    title: Expertise backed by leading AI platforms
+    lead: Our team is Claude Certified, and Spectravia is a Microsoft Solutions Partner in the Microsoft AI Cloud Partner Program.
   - id: about
     eyebrow: Who we are
     title: Technology your people actually use
     text: |
-      Spectravia is a technology company based in the UAE and serving the MEA region. We turn AI, XR and enterprise software into skills, tools and platforms your teams use every day, led by a team with 20+ years of combined leadership experience.
+      Spectravia is a technology company based in the UAE and serving global markets. We turn AI, XR and enterprise software into skills, tools and platforms your teams use every day, led by a team with 20+ years of combined leadership experience.
     cta:
       label: Meet the team
       to: /about
