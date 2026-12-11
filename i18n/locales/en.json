@@ -112,7 +112,8 @@
     "contact": "Contact",
     "region": "Based in the UAE, serving global markets",
     "copyright": "© {year} {name}. All rights reserved.",
-    "motto": "Elevate performance with immersive intelligence"
+    "motto": "Elevate performance with immersive intelligence",
+    "credentials": "Certified & recognised"
   },
   "caseStudies": {
     "eyebrow": "Case studies",
@@ -178,5 +179,9 @@
     "exitFullscreen": "Exit full screen",
     "download": "Download PDF",
     "hint": "Use the arrow keys or swipe to move between slides"
+  },
+  "credentials": {
+    "claude": "Our team is Claude Certified",
+    "microsoft": "Microsoft Solutions Partner"
   }
 }

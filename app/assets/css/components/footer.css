@@ -92,3 +92,17 @@
   letter-spacing: var(--tracking-wide);
   text-transform: uppercase;
 }
+
+.site-footer__credentials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-block-start: var(--space-5);
+}
+
+.site-footer__brand .site-footer__credentials img {
+  width: auto;
+  height: 48px;
+  margin: 0;
+}

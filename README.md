@@ -93,6 +93,7 @@ nuxt.config.ts
 - **Add a simple page** (legal, etc.) — add `content/<locale>/docs/<name>.md` → `/<name>`.
 - **Videos** — in a partner's `media:` list, switch an entry from `provider: placeholder` to `provider: vimeo` (`id: "<videoId>"` or `"<videoId>:<hash>"` for unlisted videos) or `provider: youtube` (`id: "<videoId>"`). Self-hosted files use `provider: file` with `src:`. Embeds only load when the visitor clicks play.
 - **Pitch deck (`/deck`)** — a full-screen slide viewer shared by link (Next/Back buttons, arrow keys, swipe, slide overview, full screen; `#5` in the link opens slide 5). It is not linked from the site, is marked `noindex` and stays out of the sitemap. To replace the deck run `npm run deck -- path/to/deck.pptx`, then list one alt text per slide in `config/deck.config.ts` (`showDownload: true` adds a "Download PDF" button). Animations and transitions are not kept.
+- **Certification badges** — listed in `credentials` in `config/site.config.ts` (image, size, caption i18n key under `credentials.*`). They appear in the home "Certified & recognised" strip (text: `credentials` section in `content/<locale>/pages/home.yml`) and in the footer. Use transparent PNGs in `public/images/credentials/` and run `npm run images -- credentials`.
 - **Images** — drop originals into `public/images/...` and run `npm run images` to generate `.webp` versions; reference the `.webp` in content.
 
 If an Arabic file is missing, the English version is shown as a fallback.

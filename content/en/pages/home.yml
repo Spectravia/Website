@@ -62,6 +62,10 @@ sections:
     eyebrow: Our partners
     title: Built in-house, extended by global specialists
     lead: We design and build AI and platform solutions in-house. For specialist needs, we represent global leaders across the Middle East and Africa — Fifth Ingenium for industrial XR, Blippar for AR, Next World for VR safety training and RPM Training Solutions for performance programmes.
+  - id: credentials
+    eyebrow: Certified & recognised
+    title: Expertise backed by leading AI platforms
+    lead: Our team is Claude Certified, and Spectravia is a Microsoft Solutions Partner in the Microsoft AI Cloud Partner Program.
   - id: about
     eyebrow: Who we are
     title: Technology your people actually use

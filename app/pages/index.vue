@@ -17,6 +17,9 @@ const about = computed(() => findSection(page.value, 'about'))
 const servicesSection = computed(() => findSection(page.value, 'services'))
 const industriesSection = computed(() => findSection(page.value, 'industries'))
 const partnersSection = computed(() => findSection(page.value, 'partners'))
+const credentialsSection = computed(() => findSection(page.value, 'credentials'))
+const site = useSite()
+const { t } = useI18n()
 const casesSection = computed(() => findSection(page.value, 'cases'))
 const featuredCases = computed(() => (cases.value ?? []).filter(c => c.featured).slice(0, 3))
 </script>
@@ -188,6 +191,41 @@ const featuredCases = computed(() => (cases.value ?? []).filter(c => c.featured)
             compact
           />
         </div>
+      </div>
+    </section>
+
+    <!-- Certifications and partner programmes -->
+    <section
+      v-if="credentialsSection && site.credentials.length"
+      class="section"
+    >
+      <div class="container">
+        <UiSectionHeader
+          :eyebrow="credentialsSection.eyebrow"
+          :title="credentialsSection.title"
+          :lead="credentialsSection.lead"
+          center
+        />
+        <ul
+          class="credentials"
+          role="list"
+        >
+          <li
+            v-for="(credential, i) in site.credentials"
+            :key="credential.image"
+            v-reveal="i * 100"
+            class="credentials__item"
+          >
+            <img
+              :src="credential.image"
+              :alt="t(credential.label)"
+              :width="credential.width"
+              :height="credential.height"
+              loading="lazy"
+            >
+            <span>{{ t(credential.label) }}</span>
+          </li>
+        </ul>
       </div>
     </section>
 
