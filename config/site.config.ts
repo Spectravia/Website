@@ -90,6 +90,7 @@ export const siteConfig = {
           { label: 'partners.blippar', to: '/partners/blippar' },
           { label: 'partners.nextworld', to: '/partners/nextworld' },
           { label: 'partners.rpm', to: '/partners/rpm' },
+          { label: 'partners.mattermind', to: '/partners/mattermind' },
         ],
       },
     ] satisfies { title: string, links: NavItem[] }[],
