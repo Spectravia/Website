@@ -106,11 +106,11 @@
     "backHome": "Back to home"
   },
   "footer": {
-    "tagline": "Driving technological advancement with cutting-edge innovation — AI, immersive reality and enterprise platforms for the Middle East, Africa and beyond.",
+    "tagline": "Driving technological advancement with cutting-edge innovation — AI, immersive reality and enterprise platforms for global markets.",
     "company": "Company",
     "partners": "Partners",
     "contact": "Contact",
-    "region": "Based in the UAE, serving the Middle East & Africa",
+    "region": "Based in the UAE, serving global markets",
     "copyright": "© {year} {name}. All rights reserved.",
     "motto": "Elevate performance with immersive intelligence"
   },
@@ -167,7 +167,7 @@
   },
   "deck": {
     "title": "AI adoption pitch deck",
-    "description": "Spectravia pitch deck: practical AI training, advisory and enablement for organisations in the Middle East and Africa, with case studies.",
+    "description": "Spectravia pitch deck: practical AI training, advisory and enablement for organisations in global markets, with case studies.",
     "previous": "Previous slide",
     "next": "Next slide",
     "counter": "Slide {current} of {total}",
