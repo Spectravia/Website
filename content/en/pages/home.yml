@@ -31,22 +31,25 @@ sections:
     title: Capabilities that move organizations forward
     lead: Three complementary service lines. AI and platforms are built in-house; specialist XR is delivered with world-class partners.
   - id: how
-    eyebrow: How we work
-    title: A clear path from idea to impact
-    lead: Every engagement follows four steps, so you see value early and scale with confidence.
+    eyebrow: Our AI approach
+    title: Build your company's AI operating system
+    lead: Value in one area in about 12 weeks, then faster with every area that follows, while we help your leaders change how decisions get made.
     items:
-      - title: Discover
-        text: We map your goals, teams and systems, and pick the use cases with the clearest return.
-        icon: lucide:search
-      - title: Pilot
-        text: A focused pilot proves value with real users and measurable targets, in weeks rather than months.
+      - title: Align
+        text: About 3 weeks. The CEO and top team pick 3 to 5 value areas and set the rules and AI cost model.
+        icon: lucide:compass
+      - title: Prove
+        text: About 12 weeks. One workflow is redesigned around its decisions, with AI agents live on your existing systems.
         icon: lucide:flask-conical
-      - title: Deploy
-        text: We roll out at scale, integrated with your systems, security and processes.
-        icon: lucide:rocket
-      - title: Adopt
-        text: Training, change support and continuous improvement keep the solution paying off.
-        icon: lucide:trending-up
+      - title: Extend
+        text: Areas 2 to 5 reuse the knowledge, models and agents already built, under shared governance.
+        icon: lucide:layers
+      - title: Rewire management
+        text: Runs alongside. Clear decision rights and signals that tell leaders when to step in.
+        icon: lucide:users
+    cta:
+      label: See our AI approach
+      to: /ai-approach
   - id: industries
     eyebrow: Industries
     title: Built for the sectors that power economies

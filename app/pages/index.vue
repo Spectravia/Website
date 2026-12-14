@@ -112,7 +112,7 @@ const featuredCases = computed(() => (cases.value ?? []).filter(c => c.featured)
       </div>
     </section>
 
-    <!-- How we work -->
+    <!-- How we work: AI approach summary -->
     <section
       v-if="how?.items?.length"
       class="section section--spaced"
@@ -145,6 +145,17 @@ const featuredCases = computed(() => (cases.value ?? []).filter(c => c.featured)
             </p>
           </li>
         </ol>
+        <div
+          v-if="how.cta"
+          class="section__more"
+        >
+          <UiButton
+            :to="how.cta.to"
+            icon="lucide:arrow-right"
+          >
+            {{ how.cta.label }}
+          </UiButton>
+        </div>
       </div>
     </section>
 
