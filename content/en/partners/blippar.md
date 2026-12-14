@@ -1,5 +1,5 @@
 ---
-title: Blippar
+title: "Blippar WebAR & Augmented Reality Partner"
 description: Blippar creates browser-based augmented reality for brands, creators, developers and educators, represented in the Middle East and Africa by Spectravia.
 name: Blippar
 order: 3

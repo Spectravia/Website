@@ -13,8 +13,8 @@ const { data: cases } = await useCaseStudies()
 if (!partner.value) throw createError({ statusCode: 404, statusMessage: 'Partner not found', fatal: true })
 
 usePageSeo({
-  title: () => partner.value?.name,
-  description: () => partner.value?.summary,
+  title: () => partner.value?.title || partner.value?.name,
+  description: () => partner.value?.description || partner.value?.summary,
 })
 
 const partnerCases = computed(() => (cases.value ?? []).filter(c => c.partner === slug))

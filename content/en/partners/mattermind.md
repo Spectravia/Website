@@ -1,5 +1,5 @@
 ---
-title: MatterMind AI
+title: "MatterMind AI: Physics-Grounded Industrial AI"
 description: MatterMind AI builds the intelligence infrastructure for the physical world, bringing physics-grounded AI to energy, oil and gas, infrastructure and manufacturing.
 name: MatterMind AI
 order: 5

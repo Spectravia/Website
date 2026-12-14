@@ -1,9 +1,9 @@
-title: About us
-description: Meet Spectravia's leadership team and discover the mission behind our work in AI, immersive technology and digital transformation.
+title: "About Spectravia: AI & XR Company in the UAE"
+description: "Meet Spectravia, a UAE-based AI and XR company serving the UAE, KSA, the Middle East & Africa and global clients, with a Claude Certified team."
 hero:
   eyebrow: About Spectravia
   title: Technologists, strategists and builders
-  lead: A leadership team with decades of experience across XR, software engineering and digital transformation — across global markets.
+  lead: A leadership team with decades of experience across XR, software engineering and digital transformation, across the Middle East, Africa and global markets.
 sections:
   - id: mission
     eyebrow: Our mission
@@ -26,7 +26,7 @@ sections:
         text: Clear objectives and measurable impact, from the first pilot to full deployment.
         icon: lucide:target
       - title: Global reach
-        text: Based in the UAE, with long-standing relationships and market knowledge serving clients in global markets.
+        text: Based in the UAE, with long-standing relationships and market knowledge across the UAE, Saudi Arabia and the wider Middle East and Africa, serving clients worldwide.
         icon: lucide:globe
   - id: team
     eyebrow: Our leadership team

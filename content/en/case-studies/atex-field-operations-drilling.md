@@ -1,5 +1,5 @@
 ---
-title: Digital inspections and remote expert support for ATEX field operations
+title: "XR remote expert support for ATEX drilling rigs"
 description: How a NYSE-listed drilling company digitised inspections across 13 rigs and brought remote experts into the field with BraIND XR.
 order: 1
 featured: true

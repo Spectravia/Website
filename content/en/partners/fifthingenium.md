@@ -1,6 +1,6 @@
 ---
-title: Fifth Ingenium
-description: Fifth Ingenium builds extended reality and AI solutions — including BraIND for energy and manufacturing and TINALP for universities — represented in the Middle East and Africa by Spectravia.
+title: "Fifth Ingenium BraIND XR for Energy & Industry"
+description: "Fifth Ingenium builds XR and AI solutions, including BraIND for energy and manufacturing and TINALP for universities, represented in MEA by Spectravia."
 name: Fifth Ingenium
 order: 1
 tagline: Extended reality + AI for industry, education and healthcare

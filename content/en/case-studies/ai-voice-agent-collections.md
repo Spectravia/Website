@@ -1,5 +1,5 @@
 ---
-title: AI voice agent for collections
+title: "AI voice agent for Saudi real estate collections"
 description: How a leading Saudi real estate developer unified its customer data and deployed an Arabic AI voice agent that cut overdue days by 90% in year one.
 order: 2
 featured: true
