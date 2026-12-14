@@ -1,5 +1,5 @@
 ---
-title: AI bag scanning for an airline
+title: "AI computer vision bag scanning for an airline"
 description: How a major regional low-cost airline used an AI vision model inside its own app to measure cabin bags in real time and shorten check-in queues.
 order: 4
 featured: false

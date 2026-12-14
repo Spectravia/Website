@@ -1,5 +1,5 @@
 ---
-title: AI upskilling for a bank
+title: "Corporate AI training for 1,200 bank staff"
 description: How a large regional bank with 300+ branches prepared 1,200 staff and managers for AI with a two-track training programme.
 order: 5
 featured: false

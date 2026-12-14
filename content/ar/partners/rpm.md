@@ -1,6 +1,6 @@
 ---
 # مسودة ترجمة — تحتاج إلى مراجعة من متحدث أصلي
-title: RPM Training Solutions
+title: "RPM Training Solutions: تدريب القيادة"
 description: تقدّم RPM Training Solutions (Resource Performance Management) برامج القيادة والمبيعات والأداء المؤسسي في دول الخليج، بالشراكة مع Spectravia.
 name: RPM Training Solutions
 order: 4

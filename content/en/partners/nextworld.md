@@ -1,5 +1,5 @@
 ---
-title: Next World
+title: "Next World VR Safety & HSE Training"
 description: Next World provides subscription-based VR safety and soft-skills training, represented in the Middle East and Africa by Spectravia.
 name: Next World
 order: 2

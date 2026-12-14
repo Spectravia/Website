@@ -1,5 +1,5 @@
 ---
-title: From static quizzes to gamified HSE verification in AR
+title: "Gamified AR HSE training for a refiner in Oman"
 description: How a refining and petroleum company in Oman turned HSE knowledge checks into an engaging, team-based AR experience with BraIND Training.
 order: 3
 featured: false

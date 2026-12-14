@@ -1,6 +1,6 @@
 ---
-title: RPM Training Solutions
-description: RPM Training Solutions (Resource Performance Management) delivers leadership, sales and organizational performance programmes across the GCC, in partnership with Spectravia.
+title: "RPM Training Solutions: Leadership Training"
+description: "RPM Training Solutions delivers leadership, sales and organizational performance programmes across the GCC, in partnership with Spectravia."
 name: RPM Training Solutions
 order: 4
 tagline: RPM Training Solutions

@@ -1,6 +1,6 @@
 ---
 # مسودة ترجمة — تحتاج إلى مراجعة من متحدث أصلي
-title: Fifth Ingenium
+title: "Fifth Ingenium: واقع ممتد BraIND للطاقة والصناعة"
 description: تطوّر Fifth Ingenium حلول الواقع الممتد والذكاء الاصطناعي — ومنها BraIND لقطاعَي الطاقة والتصنيع وTINALP للجامعات — وتمثّلها Spectravia في الشرق الأوسط وأفريقيا.
 name: Fifth Ingenium
 order: 1

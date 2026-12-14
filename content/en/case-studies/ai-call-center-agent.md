@@ -1,5 +1,5 @@
 ---
-title: Native Arabic AI call-center agent
+title: "Saudi-accent Arabic AI call-center agent"
 description: How a regional network of educational institutions went live in one month with a Saudi-accent AI agent that handles 20,000 call minutes a month.
 order: 6
 featured: true
