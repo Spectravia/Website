@@ -2,6 +2,7 @@
   "nav": {
     "home": "الرئيسية",
     "services": "خدماتنا",
+    "aiApproach": "نهجنا في الذكاء الاصطناعي",
     "industries": "القطاعات",
     "partners": "شركاؤنا",
     "about": "من نحن",
@@ -184,5 +185,10 @@
   "credentials": {
     "claude": "فريقنا حاصل على شهادة Claude",
     "microsoft": "شريك حلول Microsoft"
+  },
+  "aiApproach": {
+    "phase": "المرحلة {n}",
+    "output": "المُخرَج",
+    "area": "المجال {n}"
   }
 }

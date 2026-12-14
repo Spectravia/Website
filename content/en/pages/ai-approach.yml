@@ -1,0 +1,92 @@
+title: "Our AI Approach: The AI Operating System"
+description: How Spectravia helps leadership teams build an AI operating system, a company second brain, with value in one area in 12 weeks and faster with each new one.
+hero:
+  eyebrow: Our AI approach
+  title: Give your company a second brain, then run the business around it
+  highlight: second brain
+  lead: We help leadership teams build an AI operating system. You see value in one area in about 12 weeks, then faster with every area that follows. And we change how decisions get made, not just which tools people use.
+  primaryCta:
+    label: Book a leadership workshop
+    to: /contact?topic=call
+  secondaryCta:
+    label: See the four phases
+    to: "#phases"
+sections:
+  - id: brain
+    title: Enterprise second brain
+    items:
+      - title: Expert know-how
+      - title: Business rules
+      - title: AI agents
+      - title: Your systems and data
+      - title: Decisions
+  - id: principle
+    eyebrow: Our guiding principle
+    title: Own the context, rent the technology
+    text: Your knowledge, rules and decisions stay yours. Models and tools are swappable, so you never get locked in.
+  - id: phases
+    eyebrow: How it works
+    title: Three phases to build it, one track to change how you manage
+    lead: Time runs from left to right. The management track starts with the pilot and runs alongside it.
+  - id: phase-align
+    eyebrow: About 3 weeks
+    title: Align
+    items:
+      - title: CEO and top-team workshop
+      - title: Pick 3 to 5 value areas
+      - title: Set the AI operating system rules and AI cost model
+    text: AI operating system charter and ranked value areas
+  - id: phase-prove
+    eyebrow: About 12 weeks, one area
+    title: Prove
+    items:
+      - title: Redesign one workflow around its decisions
+      - title: Capture business rules and expert know-how
+      - title: Deploy AI agents on your existing systems
+    text: First measurable value, plus reusable building blocks
+  - id: phase-extend
+    eyebrow: Areas 2 to 5
+    title: Extend
+    items:
+      - title: Reuse knowledge, models and agents
+      - title: Shared governance, no AI sprawl
+      - title: Fund the platform, not one-off projects
+    text: One company view, faster with each area
+  - id: phase-rewire
+    eyebrow: Runs alongside
+    title: Rewire management
+    items:
+      - title: Signals, not meetings
+        text: Clear thresholds tell leaders when to step in, instead of standing reviews.
+      - title: Clear decision rights
+        text: What an agent decides alone, what needs human judgment, and what goes to the CEO.
+      - title: Managers as coaches
+        text: Fewer layers, and training that builds judgment skills.
+  - id: compounding
+    eyebrow: Why it pays off
+    title: Value compounds with every new area
+    lead: Each area reuses what the last one built, so the second brain gets smarter and every rollout gets faster.
+    text: Illustration only. Shared building blocks make each new area quicker to deliver.
+    items:
+      - title: Tool vendors
+        text: Sell software. Nobody changes how the work or the decisions are done.
+      - title: Training providers
+        text: Build awareness. Nothing gets deployed.
+      - title: Spectravia
+        text: We lead the strategy and the management change, our technology team and partners build, and you own the result.
+  - id: start
+    eyebrow: Working with us
+    title: Start small, then scale
+    items:
+      - title: Leadership workshop
+        text: One session with the CEO and top team to set the ambition, the rules and the first value areas.
+      - title: 12-week pilot
+        text: One area redesigned and live with real users, measured against agreed targets.
+      - title: Long-term partnership
+        text: Extend area by area, and support the management change as the system grows.
+  - id: cta
+    title: Ready to build your company's AI operating system?
+    text: Start with a leadership workshop. We will map your first value areas and show what a 12-week pilot could deliver.
+    cta:
+      label: Book a leadership workshop
+      to: /contact?topic=call

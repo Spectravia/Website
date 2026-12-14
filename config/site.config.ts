@@ -61,6 +61,7 @@ export const siteConfig = {
   nav: [
     { label: 'nav.home', to: '/' },
     { label: 'nav.services', to: '/services' },
+    { label: 'nav.aiApproach', to: '/ai-approach' },
     { label: 'nav.industries', to: '/industries' },
     { label: 'nav.caseStudies', to: '/case-studies' },
     { label: 'nav.partners', to: '/partners' },
@@ -78,6 +79,7 @@ export const siteConfig = {
         links: [
           { label: 'nav.about', to: '/about' },
           { label: 'nav.services', to: '/services' },
+          { label: 'nav.aiApproach', to: '/ai-approach' },
           { label: 'nav.industries', to: '/industries' },
           { label: 'nav.caseStudies', to: '/case-studies' },
           { label: 'nav.contact', to: '/contact' },
