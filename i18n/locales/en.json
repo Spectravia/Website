@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
+    "aiApproach": "AI approach",
     "industries": "Industries",
     "partners": "Partners",
     "about": "About",
@@ -184,5 +185,10 @@
   "credentials": {
     "claude": "Our team is Claude Certified",
     "microsoft": "Microsoft Solutions Partner"
+  },
+  "aiApproach": {
+    "phase": "Phase {n}",
+    "output": "Output",
+    "area": "Area {n}"
   }
 }

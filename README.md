@@ -50,7 +50,7 @@ config/                 ← everything "parametric" (non-secret)
   taxonomy.config.ts      case-study tags and sectors (controlled vocabulary)
 content/                ← all page copy, one folder per locale (mirrored)
   en/ | ar/
-    pages/*.yml           structured copy for home, services, industries, partners, about, contact
+    pages/*.yml           structured copy for home, services, ai-approach, industries, partners, about, contact
     services/*.yml        service lines
     industries/*.yml      sectors
     team/*.yml            leadership team
@@ -65,7 +65,7 @@ app/
     ui/                   Button, SectionHeader, PageHero, RichText, CtaBanner (generic)
     blocks/               HomeHero, HeroPrism, cards, TeamMember, PartnerSolution, MediaEmbed, ContactForm
   composables/            useSite, useLocalizedContent, usePageSeo, useContactForm
-  pages/                  routes (index, services, industries, partners/, about, contact, [...slug])
+  pages/                  routes (index, services, ai-approach, industries, partners/, about, contact, [...slug])
   plugins/reveal.ts       v-reveal scroll animation directive
 shared/schemas/         ← contact form schema (used by both client and server)
 server/
@@ -93,6 +93,7 @@ nuxt.config.ts
 - **Add a simple page** (legal, etc.) — add `content/<locale>/docs/<name>.md` → `/<name>`.
 - **Videos** — in a partner's `media:` list, switch an entry from `provider: placeholder` to `provider: vimeo` (`id: "<videoId>"` or `"<videoId>:<hash>"` for unlisted videos) or `provider: youtube` (`id: "<videoId>"`). Self-hosted files use `provider: file` with `src:`. Embeds only load when the visitor clicks play.
 - **Pitch deck (`/deck`)** — a full-screen slide viewer shared by link (Next/Back buttons, arrow keys, swipe, slide overview, full screen; `#5` in the link opens slide 5). It is not linked from the site, is marked `noindex` and stays out of the sitemap. To replace the deck run `npm run deck -- path/to/deck.pptx`, then list one alt text per slide in `config/deck.config.ts` (`showDownload: true` adds a "Download PDF" button). Animations and transitions are not kept.
+- **AI approach page** (`/ai-approach`, in the menu) — copy in `content/<locale>/pages/ai-approach.yml`. Section ids are fixed: `brain` (hero visual labels), `principle`, `phases` (intro), `phase-align`, `phase-prove`, `phase-extend` (eyebrow = duration, items = bullets, text = output), `phase-rewire`, `compounding`, `start`, `cta`. The home "How we work" section summarises it and links to it. Styles: `app/assets/css/components/ai-approach.css`.
 - **Certification badges** — listed in `credentials` in `config/site.config.ts` (image, size, caption i18n key under `credentials.*`). They appear in the home "Certified & recognised" strip (text: `credentials` section in `content/<locale>/pages/home.yml`) and in the footer. Use transparent PNGs in `public/images/credentials/` and run `npm run images -- credentials`.
 - **Images** — drop originals into `public/images/...` and run `npm run images` to generate `.webp` versions; reference the `.webp` in content.
 

@@ -2,17 +2,18 @@ slug: ai-strategy
 order: 1
 icon: lucide:brain-circuit
 title: AI Strategy & Training
-summary: Train every team on AI, then turn that skill into a strategy, automation and AI agents that pay off.
+summary: Build your company's AI operating system, a second brain that delivers value in 12 weeks and grows with every area.
 text: |
-  We follow a bottom-up approach to artificial intelligence, starting with foundational AI knowledge and gradually building toward advanced, organization-wide strategy. Our programs begin by equipping teams with essential concepts, practical skills and hands-on understanding, then progress into applied AI, automation, data intelligence and strategic adoption frameworks.
+  We help leadership teams build an AI operating system: a company "second brain" that holds your rules, expert know-how and decisions, with AI agents working on your existing systems. Our guiding principle is simple: own the context, rent the technology.
 
-  This structured pathway ensures every stakeholder — from beginners to decision-makers — develops the confidence and capability needed to shape a complete, future-ready AI strategy that delivers real business impact.
+  We start with a short alignment phase with the CEO and top team, prove value in one area in about 12 weeks, then extend to new areas by reusing what is already built. Alongside, we train leaders and teams and help them change how decisions get made, so the system changes how the business runs, not just which tools people use.
 features:
-  - AI foundations for every team
-  - Hands-on, applied AI workshops
+  - Leadership workshop to set ambition, rules and value areas
+  - 12-week pilot in one area, measured against agreed targets
   - AI agents for voice and chat, in Arabic and English
   - Computer vision and automation
-  - AI for business leaders and decision-makers
-  - Organization-wide AI strategy and governance
+  - Business rules and expert know-how captured for reuse
+  - Shared AI governance and cost model, no AI sprawl
+  - Training for leaders and teams, from AI foundations to judgment skills
 partners:
   - rpm
