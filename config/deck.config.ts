@@ -4,12 +4,19 @@
  *
  * To replace the deck: `npm run deck -- path/to/deck.pptx`, then list one
  * entry per slide below (the slide's title, used as image alt text).
+ * The script sets `version` itself; don't edit it by hand.
  * Page title/description and the viewer's buttons are in `i18n/locales/*.json` (`deck.*`).
  */
 
 export const deckConfig = {
-  /** Folder under public/ holding slide-01.webp, slide-02.webp, ... */
+  /** Folder under public/ holding <version>/slide-01.webp, slide-02.webp, ... */
   imagesDir: 'images/deck',
+  /**
+   * Set by `npm run deck` (fingerprint of the PowerPoint file). Slides are saved
+   * in imagesDir/<version>/ so each new deck gets new image URLs and nobody sees
+   * old slides from their browser or server cache.
+   */
+  version: 'aee33dd488',
   /** PDF copy under public/ (offered as a download when `showDownload` is true) */
   pdf: 'deck/spectravia-pitch-deck.pdf',
   showDownload: false,
