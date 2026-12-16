@@ -11,16 +11,20 @@ const { t } = useI18n()
 const site = useSite()
 const localePath = useLocalePath()
 
+// Slides live in a folder named after the deck version, so a new deck gets new
+// image URLs and browsers never show cached slides from the old one.
+const imagesBase = `/${deckConfig.imagesDir}/${deckConfig.version}`
+
 usePageSeo({
   title: () => t('deck.title'),
   description: () => t('deck.description'),
-  image: `/${deckConfig.imagesDir}/og.jpg`,
+  image: `${imagesBase}/og.jpg`,
 })
 useHead({ meta: [{ name: 'robots', content: 'noindex, nofollow' }] })
 
 const slides = deckConfig.slides.map((alt, i) => ({
   alt,
-  src: `/${deckConfig.imagesDir}/slide-${String(i + 1).padStart(2, '0')}.webp`,
+  src: `${imagesBase}/slide-${String(i + 1).padStart(2, '0')}.webp`,
 }))
 const total = slides.length
 
@@ -212,7 +216,7 @@ onBeforeUnmount(() => {
         <a
           v-if="deckConfig.showDownload"
           class="deck__btn"
-          :href="`/${deckConfig.pdf}`"
+          :href="`/${deckConfig.pdf}?v=${deckConfig.version}`"
           download
           :aria-label="t('deck.download')"
           :title="t('deck.download')"
